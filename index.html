@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gioele Mariani – Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="page">
+    <header class="header">
+      <h1 class="main-name">GIOELE MARIANI</h1>
+    </header>
+
+    <nav class="top-nav">
+      <span class="nav-label nav-works">Works</span>
+    </nav>
+
+    <main class="content">
+      <section class="works">
+        <button class="work-item" data-work="venezia" data-clickable="true">Venezia panorama</button>
+        <button class="work-item" data-work="angels">Angels with dirty faces</button>
+        <button class="work-item" data-work="mistbound">Mistbound [fest]</button>
+        <button class="work-item" data-work="other">Other</button>
+      </section>
+
+      <aside class="contacts">
+        <span class="contacts-about">About me</span>
+        <p><a href="mailto:gioelemariani03@gmail.com">gioelemariani03@gmail.com</a></p>
+        <p><a href="https://www.instagram.com/gioele_mariani" target="_blank">@gioele_mariani</a></p>
+        <p>(+39) 353 4980666</p>
+      </aside>
+    </main>
+  </div>
+
+  <div class="modal" id="workModal">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content" id="modalContent">
+      <button class="modal-close" id="modalClose">×</button>
+      <h2 id="modalTitle">Venezia panorama</h2>
+      <p id="modalText">Descrizione del progetto…</p>
+      <div class="modal-box">prova</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

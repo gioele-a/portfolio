@@ -1,0 +1,141 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+
+@font-face{
+  font-family:"InterLight";
+  src:url("Inter-Light.ttf") format("truetype");
+  font-weight:300;
+}
+
+body{
+  font-family:"InterLight",sans-serif;
+  font-weight:300;
+  background:#f0efeb;
+  color:#000;
+}
+
+/* PAGE */
+.page{
+  max-width:1100px;
+  margin:0 auto;
+  padding:40px 24px 120px;
+  position:relative;
+}
+
+/* bottom line */
+.page::after{
+  content:"";
+  position:absolute;
+  left:24px;right:24px;
+  bottom:30px;
+  border-bottom:1px solid #000;
+}
+
+/* TITLE */
+.header{margin-bottom:40px;}
+.main-name{
+  font-size:48px;
+  font-weight:300;
+  letter-spacing:0.01em;
+}
+
+/* NAV */
+.top-nav{
+  display:flex;
+  gap:48px;
+  margin-bottom:32px;
+  font-size:16px;
+  letter-spacing:0.18em;
+}
+
+.nav-label{
+  display:inline-block;
+  position:relative;
+  text-decoration:none;
+  font-size:16px;
+}
+
+/* underline desktop */
+.nav-label::after{
+  content:"";
+  position:absolute;
+  left:0;width:100%;
+  height:1px;
+  background:#000;
+  bottom:-8px;
+}
+
+/* CONTENT */
+.content{
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:72px;
+}
+
+/* WORKS */
+.works{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+.work-item{
+  background:none;
+  border:none;
+  text-align:left;
+  font-size:16px;
+  cursor:pointer;
+  font-weight:300;
+  letter-spacing:0.08em;
+}
+
+/* CONTACTS */
+.contacts{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+  font-size:16px;
+  margin-top:-47px; /* alzata per allinearsi a Works */
+}
+.contacts-about{
+  font-size:16px;
+  letter-spacing:0.18em;
+  text-decoration:underline;
+  text-underline-offset:4px;
+  margin-bottom:4px;
+}
+
+/* ALL LINK STATES BLACK */
+.contacts a,
+.contacts a:visited,
+.contacts a:hover,
+.contacts a:active{
+  color:#000 !important;
+  text-decoration:none;
+}
+
+/* MODAL */
+.modal{display:none;position:fixed;inset:0;z-index:1000;}
+.modal-backdrop{position:absolute;inset:0;background:rgba(220,220,220,0.55);}
+.modal-content{
+  position:relative;
+  max-width:700px;width:90%;
+  margin:40px auto;
+  padding:24px 20px;
+  background:rgba(245,245,245,0.9);
+}
+.modal-close{
+  position:absolute;top:10px;right:16px;
+  background:none;border:none;font-size:18px;cursor:pointer;
+}
+.modal-box{
+  width:100%;max-width:600px;height:140px;
+  background:#9ae29a;display:flex;
+  align-items:center;justify-content:center;
+}
+
+/* MOBILE */
+@media(max-width:720px){
+  .content{grid-template-columns:1fr;}
+  .top-nav{flex-direction:column;gap:8px;}
+  .nav-label::after{display:none;}
+  .nav-label{text-decoration:underline;text-underline-offset:4px;}
+}
